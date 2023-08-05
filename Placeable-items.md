@@ -1,8 +1,8 @@
 ## Common properties
 *Unless stated otherwise, all placed items have the following properties:*
-* Require no tool for breaking
+* No tool is needed for breaking
 * Can be broken instantly (because technically you're taking an item laying on the ground, why would you need to mine it??)
-* Are waterloggable
+* Waterloggable
 
 ## Sherds
 ![all sherds lying on the ground](https://github.com/FREEDINN3R/Items-Displayed/blob/1.20.1/images/p2.png)
