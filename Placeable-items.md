@@ -22,4 +22,4 @@
 * 3 varieties (Diamonds, Emeralds, and Lapis)
 * Can be clicked again with the same gem to add more to the stack (up to 4 gemstones)
 
-### *Support for items from other mods are planned in the near future!*
+### *Support for other items is planned in the near future!*
